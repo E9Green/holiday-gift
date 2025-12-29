@@ -4,69 +4,96 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    font-family: Arial, sans-serif;
-  }
-  
-  .hidden {
+    font-family: "Courier New", Courier, monospace; /* Legacy text */
+    margin: 0;
+}
+
+.hidden {
     display: none;
-  }
-  
-  .start-screen {
+}
+
+/* Start Screen */
+.start-screen {
     position: absolute;
-  }
-  
-  #startBtn {
+}
+
+#startBtn {
     background: #fffbdc;
     border: none;
     padding: 15px 25px;
     font-size: 18px;
-    border-radius: 20px;
+    border-radius: 25px;
     cursor: pointer;
-  }
-  
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
 
-  .container {
+/* Layout */
+.container {
     position: relative;
-    width: 320px;
+    width: 350px;
     text-align: center;
-  }
-  
+}
 
-  .bubble {
+/* Speech Bubble */
+.bubble {
     background: #fffbdc;
-    padding: 15px;
-    border-radius: 15px;
+    padding: 20px;
+    border-radius: 25px;
     position: relative;
     margin-bottom: 20px;
-  }
-  
-  .bubble::after {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+.bubble::after {
     content: "";
     position: absolute;
     bottom: -15px;
     left: 50%;
     transform: translateX(-50%);
-    border-width: 15px 10px 0;
+    border-width: 15px 12px 0;
     border-style: solid;
     border-color: #fffbdc transparent transparent;
-  }
-  
-  #message {
+}
+
+#message {
     font-size: 16px;
-    line-height: 1.5;
+    line-height: 1.6;
     white-space: pre-line;
-  }
-  
-  .cat {
+}
+
+/* Cat */
+.cat {
     width: 130px;
-  }
-  
-  .cat.talking {
+}
+
+/* Bounce Animation */
+.cat.talking {
     animation: bounce 0.25s infinite alternate;
-  }
-  
-  @keyframes bounce {
+}
+
+@keyframes bounce {
     from { transform: translateY(0); }
     to { transform: translateY(-6px); }
-  }
-  
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+
+    .cat {
+        width: 100px;
+    }
+
+    .bubble {
+        font-size: 14px;
+        padding: 15px;
+    }
+
+    #startBtn {
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+}
