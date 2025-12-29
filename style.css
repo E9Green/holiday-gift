@@ -1,0 +1,72 @@
+body {
+    background: linear-gradient(180deg, #2c4a78, #1e3558);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .start-screen {
+    position: absolute;
+  }
+  
+  #startBtn {
+    background: #fffbdc;
+    border: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+  
+
+  .container {
+    position: relative;
+    width: 320px;
+    text-align: center;
+  }
+  
+
+  .bubble {
+    background: #fffbdc;
+    padding: 15px;
+    border-radius: 15px;
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  .bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 15px 10px 0;
+    border-style: solid;
+    border-color: #fffbdc transparent transparent;
+  }
+  
+  #message {
+    font-size: 16px;
+    line-height: 1.5;
+    white-space: pre-line;
+  }
+  
+  .cat {
+    width: 130px;
+  }
+  
+  .cat.talking {
+    animation: bounce 0.25s infinite alternate;
+  }
+  
+  @keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-6px); }
+  }
+  
